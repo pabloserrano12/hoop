@@ -1,8 +1,0 @@
-services:
-  - type: web
-    name: bioarena
-    runtime: node
-    plan: free
-    buildCommand: echo "sin dependencias"
-    startCommand: node server.js
-    healthCheckPath: /healthz
